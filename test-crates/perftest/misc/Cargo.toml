@@ -1,9 +1,9 @@
 [package]
 name = "protobuf-perftest-misc"
 version = "0.0.0"
-authors = ["Stepan Koltsov <stepan.koltsov@gmail.com>"]
-publish = false
-edition = "2021"
+authors.workspace = true
+publish.workspace = true
+edition.workspace = true
 
 [lib]
 test = false
@@ -14,12 +14,10 @@ default = []
 with-bytes = ["bytes", "protobuf/with-bytes"]
 
 [dependencies]
-bytes = { version = "1.1", optional = true }
-fastrand = "1.4.0"
+bytes = { workspace = true, optional = true }
+fastrand.workspace = true
 
-[dependencies.protobuf]
-path = "../../../protobuf"
-features = ["with-bytes"]
+protobuf = { workspace = true, features = ["with-bytes"] }
 
 [build-dependencies]
-protobuf-codegen = { path = "../../../protobuf-codegen" }
+protobuf-codegen.workspace = true

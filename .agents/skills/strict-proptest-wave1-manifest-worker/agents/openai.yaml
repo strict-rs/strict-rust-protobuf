@@ -1,0 +1,6 @@
+interface:
+  display_name: "Wave 1 Manifest Worker"
+  short_description: "Wire the strict-test-support dependency and proptest strict-test feature"
+  default_prompt: "Use $strict-proptest-wave1-manifest-worker for the assigned strict Proptest worker slice."
+policy:
+  allow_implicit_invocation: false

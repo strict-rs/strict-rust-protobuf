@@ -1,0 +1,4 @@
+[submodule ".agents/plugins/rust-template-core"]
+	path = .agents/plugins/rust-template-core
+	url = https://github.com/earthlings-dev/agentic-plugin-rust-template.git
+	branch = main

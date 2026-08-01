@@ -4,7 +4,7 @@ use std::fmt;
 pub struct JsonNumberLit(pub String);
 
 impl fmt::Display for JsonNumberLit {
-    fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {
-        fmt::Display::fmt(&self.0, f)
-    }
+  fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {
+    fmt::Display::fmt(&self.0, f)
+  }
 }

@@ -1,9 +1,9 @@
 [package]
 name = "protobuf-test-common"
 version = "0.0.0"
-authors = ["Stepan Koltsov <stepan.koltsov@gmail.com>"]
-publish = false
-edition = "2021"
+authors.workspace = true
+publish.workspace = true
+edition.workspace = true
 description = """
 Common code of protobuf tests
 """
@@ -18,13 +18,13 @@ proto3 = []
 with-bytes = ["bytes", "protobuf/with-bytes"]
 
 [dependencies]
-anyhow    = "1.0.53"
-glob         = "0.2"
-log          = "0.4"
-env_logger   = "0.5.*"
-tempfile     = "3.0"
-bytes = { version = "1.1", optional = true }
+anyhow.workspace = true
+glob.workspace = true
+log.workspace = true
+env_logger.workspace = true
+tempfile.workspace = true
+bytes = { workspace = true, optional = true }
 
-protobuf = { path = "../../protobuf" }
-protobuf-json-mapping = { path = "../../protobuf-json-mapping" }
-protobuf-codegen = { path = "../../protobuf-codegen" }
+protobuf.workspace = true
+protobuf-json-mapping.workspace = true
+protobuf-codegen.workspace = true

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Strict Proptest Wave 4"
+  short_description: "Run state-machine transitions through the strict runner"
+  default_prompt: "Use $strict-proptest-wave4 to complete strict proptest wave 4."

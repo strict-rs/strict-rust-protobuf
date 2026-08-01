@@ -4,9 +4,9 @@
 //! as pure rust codegen, and with codegen dependent on `protoc` binary.
 
 pub mod generated_with_pure {
-    include!(concat!(env!("OUT_DIR"), "/generated_with_pure/mod.rs"));
+  include!(concat!(env!("OUT_DIR"), "/generated_with_pure/mod.rs"));
 }
 
 pub mod generated_with_native {
-    include!(concat!(env!("OUT_DIR"), "/generated_with_native/mod.rs"));
+  include!(concat!(env!("OUT_DIR"), "/generated_with_native/mod.rs"));
 }

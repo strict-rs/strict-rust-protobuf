@@ -1,0 +1,29 @@
+[package]
+name         = "stask"
+version      = "0.1.0"
+edition      = "2024"
+license      .workspace = true
+authors      = ["Takumi Shimada <hello@takumi.earth>"]
+repository   = "https://github.com/strict-rs/strict-rust-protobuf"
+publish      .workspace = true
+readme       .workspace = true
+description  = "Repository-specific `x` extension runner for the installed `template` workflow."
+default-run  = "stask"
+
+[lib]
+name = "stask"
+path = "src/lib.rs"
+
+[[bin]]
+name = "stask"
+path = "src/main.rs"
+
+# [lints]
+# workspace = true
+
+[dependencies]
+template-core.workspace  = true
+template-stask.workspace = true
+
+[dev-dependencies]
+strict-test-support.workspace = true

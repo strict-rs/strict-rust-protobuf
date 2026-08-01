@@ -2,13 +2,13 @@
 name = "protobuf-examples-pure-vs-protoc"
 version = "0.0.0"
 authors = ["Jeff Garzik <jeff@bloq.com>"]
-edition = "2021"
-publish = false
+edition.workspace = true
+publish.workspace = true
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
-protobuf = { path = "../../protobuf" }
+protobuf.workspace = true
 
 [build-dependencies]
-protobuf-codegen = { path = "../../protobuf-codegen" }
+protobuf-codegen.workspace = true

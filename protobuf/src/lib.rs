@@ -28,15 +28,14 @@
 //!
 //! ## Accompanying crates
 //!
-//! * [`protobuf-json-mapping`](https://docs.rs/protobuf-json-mapping)
-//!   implements JSON parsing and serialization for protobuf messages.
-//! * [`protobuf-codegen`](https://docs.rs/protobuf-codegen)
-//!   can be used to generate rust code from `.proto` crates.
-//! * [`protoc-bin-vendored`](https://docs.rs/protoc-bin-vendored)
-//!   contains `protoc` command packed into the crate.
-//! * [`protobuf-parse`](https://docs.rs/protobuf-parse) contains
-//!   `.proto` file parser. Rarely need to be used directly,
-//!   but can be used for mechanical processing of `.proto` files.
+//! * [`protobuf-json-mapping`](https://docs.rs/protobuf-json-mapping) implements JSON parsing and
+//!   serialization for protobuf messages.
+//! * [`protobuf-codegen`](https://docs.rs/protobuf-codegen) can be used to generate rust code from
+//!   `.proto` crates.
+//! * [`protoc-bin-vendored`](https://docs.rs/protoc-bin-vendored) contains `protoc` command packed
+//!   into the crate.
+//! * [`protobuf-parse`](https://docs.rs/protobuf-parse) contains `.proto` file parser. Rarely need
+//!   to be used directly, but can be used for mechanical processing of `.proto` files.
 
 #![deny(missing_docs)]
 #![deny(rustdoc::broken_intra_doc_links)]

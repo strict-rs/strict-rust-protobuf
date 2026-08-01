@@ -1,18 +1,35 @@
-*.dSYM
-*~
-.*.swp
-.gdb_history
-tmp*
-*.dylib
-*.rlib
-*.bin
-*.so
-src/test/v*/pb_*.rs
-src/test/v*/*_pb.rs
-src/test/lib
-protobuf-bin-gen-rust
-protoc-gen-rs
-target/
+# Cargo / rust
+/target/
+**/*.rs.bk
+**/*.rmeta
+
+# Coverage reports (written by `template coverage`)
+cov/
+/report/
+
+# Code metrics (written by `template cq`)
+/metrics/
+
+# Mutation testing output (written by `template mutants`)
+/mutants.out/
+/mutants.out.old/
+
+# Rustfmt backup
+**/*.bk
+
+# Intentionally do not lock
 Cargo.lock
-.idea
-*.iml
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env overrides
+.envrc
+.direnv/

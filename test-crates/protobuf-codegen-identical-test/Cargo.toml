@@ -2,8 +2,8 @@
 name = "protobuf-codegen-identical-test"
 version = "0.0.0"
 authors = ["Nikhil Benesch <nikhil.benesch@gmail.com>"]
-publish = false
-edition = "2021"
+publish.workspace = true
+edition.workspace = true
 description = "Test protoc-based and pure rust codegen produce identical output"
 
 [lib]
@@ -11,14 +11,14 @@ test = false
 doctest = false
 
 [dev-dependencies]
-anyhow = "1.0.57"
-tempfile = "3"
-regex = "1.3.9"
+anyhow.workspace = true
+tempfile.workspace = true
+regex.workspace = true
 
-protoc-bin-vendored = { workspace = true }
+protoc-bin-vendored.workspace = true
 
-protobuf = { path = "../../protobuf" }
-protobuf-support = { path = "../../protobuf-support" }
-protobuf-codegen = { path = "../../protobuf-codegen" }
-protobuf-test-common = { path = "../../test-crates/protobuf-test-common" }
-protobuf-parse = { path = "../../protobuf-parse" }
+protobuf.workspace = true
+protobuf-support.workspace = true
+protobuf-codegen.workspace = true
+protobuf-test-common.workspace = true
+protobuf-parse.workspace = true

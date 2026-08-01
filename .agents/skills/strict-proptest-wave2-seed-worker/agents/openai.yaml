@@ -1,0 +1,6 @@
+interface:
+  display_name: "Wave 2 Seed Worker"
+  short_description: "Cover strict seed resolution and persistence-free behavior"
+  default_prompt: "Use $strict-proptest-wave2-seed-worker for the assigned strict Proptest worker slice."
+policy:
+  allow_implicit_invocation: false

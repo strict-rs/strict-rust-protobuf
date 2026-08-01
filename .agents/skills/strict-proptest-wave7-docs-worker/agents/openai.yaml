@@ -1,0 +1,6 @@
+interface:
+  display_name: "Wave 7 Docs Worker"
+  short_description: "Document the strict API in changelogs, book, README sources, and examples"
+  default_prompt: "Use $strict-proptest-wave7-docs-worker for the assigned strict Proptest worker slice."
+policy:
+  allow_implicit_invocation: false

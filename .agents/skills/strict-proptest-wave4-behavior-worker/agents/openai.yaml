@@ -1,0 +1,6 @@
+interface:
+  display_name: "Wave 4 Behavior Worker"
+  short_description: "Add positive and negative state-machine strict behavior coverage"
+  default_prompt: "Use $strict-proptest-wave4-behavior-worker for the assigned strict Proptest worker slice."
+policy:
+  allow_implicit_invocation: false

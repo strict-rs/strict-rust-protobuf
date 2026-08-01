@@ -1,0 +1,4 @@
+interface:
+  display_name: "Strict Proptest Wave 6"
+  short_description: "Refactor panicking library paths for strict policy"
+  default_prompt: "Use $strict-proptest-wave6 to complete strict proptest wave 6."

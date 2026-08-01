@@ -1,0 +1,4 @@
+interface:
+  display_name: "Strict Proptest Wave 1"
+  short_description: "Wire strict dependency and lint foundation"
+  default_prompt: "Use $strict-proptest-wave1 to complete strict proptest wave 1."

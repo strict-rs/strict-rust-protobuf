@@ -1,9 +1,9 @@
 [package]
 name = "protobuf-codegen-protoc-test"
 version = "0.0.0"
-authors = ["Stepan Koltsov <stepan.koltsov@gmail.com>"]
-publish = false
-edition = "2021"
+authors.workspace = true
+publish.workspace = true
+edition.workspace = true
 description = "Test protoc codegen"
 
 [lib]
@@ -16,18 +16,18 @@ proto3 = []
 with-bytes = ["bytes", "protobuf/with-bytes", "protobuf-test-common/with-bytes"]
 
 [build-dependencies]
-glob        = "0.2"
-log         = "0.4"
-env_logger  = "0.5.*"
+glob.workspace = true
+log.workspace = true
+env_logger.workspace = true
 
-protoc-bin-vendored = { workspace = true }
+protoc-bin-vendored.workspace = true
 
-protobuf-codegen = { path = "../../protobuf-codegen" }
-protobuf-test-common = { path = "../../test-crates/protobuf-test-common" }
+protobuf-codegen.workspace = true
+protobuf-test-common.workspace = true
 
 [dependencies]
-bytes = { version = "1.1", optional = true }
+bytes = { workspace = true, optional = true }
 
-protobuf = { path = "../../protobuf" }
-protobuf-test-common = { path = "../../test-crates/protobuf-test-common" }
-protobuf-json-mapping = { path = "../../protobuf-json-mapping" }
+protobuf.workspace = true
+protobuf-test-common.workspace = true
+protobuf-json-mapping.workspace = true

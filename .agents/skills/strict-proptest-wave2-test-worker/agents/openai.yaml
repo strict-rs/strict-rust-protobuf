@@ -1,0 +1,6 @@
+interface:
+  display_name: "Wave 2 Test Worker"
+  short_description: "Verify the integrated native strict runner and feature matrix"
+  default_prompt: "Use $strict-proptest-wave2-test-worker for the assigned strict Proptest worker slice."
+policy:
+  allow_implicit_invocation: false

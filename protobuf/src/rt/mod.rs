@@ -47,16 +47,16 @@ pub use crate::wire_format::WireType;
 
 /// Given `u64` value compute varint encoded length.
 pub fn compute_raw_varint64_size(value: u64) -> u64 {
-    encoded_varint64_len(value) as u64
+  encoded_varint64_len(value) as u64
 }
 
 /// Given `u32` value compute varint encoded length.
 pub(crate) fn compute_raw_varint32_size(value: u32) -> u64 {
-    compute_raw_varint64_size(value as u64)
+  compute_raw_varint64_size(value as u64)
 }
 
 /// Compute tag size. Size of tag does not depend on wire type.
 #[inline]
 pub fn tag_size(field_number: u32) -> u64 {
-    encoded_varint64_len((field_number as u64) << 3) as u64
+  encoded_varint64_len((field_number as u64) << 3) as u64
 }

@@ -1,22 +1,22 @@
 [package]
 name = "protoc-bin"
 version = "0.0.0"
-authors = ["Stepan Koltsov <stepan.koltsov@gmail.com>"]
-license = "MIT"
-homepage = "https://github.com/stepancheg/rust-protobuf/"
-repository = "https://github.com/stepancheg/rust-protobuf/"
+authors.workspace = true
+license.workspace = true
+homepage.workspace = true
+repository.workspace = true
 description = """
 Internal crate to rust-protobuf
 """
-publish = false
-edition = "2021"
+publish.workspace = true
+edition.workspace = true
 
 [lib]
 doctest = false
 bench = false
 
 [dependencies]
-protoc-bin-vendored = { workspace = true }
+protoc-bin-vendored.workspace = true
 
 [package.metadata.docs.rs]
 all-features = true

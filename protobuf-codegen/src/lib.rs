@@ -106,11 +106,11 @@
 //! Sometimes generated code need to be adjusted, e. g. to have custom derives.
 //!
 //! rust-protobuf provides two options to do that:
-//! * generated `.rs` files contain `@@protoc_insertion_point(...)` markers
-//!   (similar markers inserts Google's protobuf generator for C++ or Java).
-//!   Simple script `sed` one-liners can be used to replace these markers with custom annotations.
-//! * `Codegen::customize_callback` can be used to patch generated code
-//!   when invoked from `build.rs` script.
+//! * generated `.rs` files contain `@@protoc_insertion_point(...)` markers (similar markers inserts
+//!   Google's protobuf generator for C++ or Java). Simple script `sed` one-liners can be used to
+//!   replace these markers with custom annotations.
+//! * `Codegen::customize_callback` can be used to patch generated code when invoked from `build.rs`
+//!   script.
 //!
 //! # Serde
 //!

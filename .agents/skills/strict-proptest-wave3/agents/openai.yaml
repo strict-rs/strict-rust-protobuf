@@ -1,0 +1,4 @@
+interface:
+  display_name: "Strict Proptest Wave 3"
+  short_description: "Migrate attribute macro codegen"
+  default_prompt: "Use $strict-proptest-wave3 to complete strict proptest wave 3."

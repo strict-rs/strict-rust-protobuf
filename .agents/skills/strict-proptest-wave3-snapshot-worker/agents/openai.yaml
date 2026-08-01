@@ -1,0 +1,6 @@
+interface:
+  display_name: "Wave 3 Snapshot Worker"
+  short_description: "Regenerate proptest-macro snapshots for the strict codegen output"
+  default_prompt: "Use $strict-proptest-wave3-snapshot-worker for the assigned strict Proptest worker slice."
+policy:
+  allow_implicit_invocation: false

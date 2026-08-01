@@ -1,0 +1,4 @@
+interface:
+  display_name: "Strict Proptest Orchestrator"
+  short_description: "Orchestrate strict Proptest waves"
+  default_prompt: "Use $strict-proptest-orchestrator to run the strict Proptest refactor wave by wave."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Strict Proptest Wave 2"
+  short_description: "Implement native strict runner"
+  default_prompt: "Use $strict-proptest-wave2 to complete strict proptest wave 2."

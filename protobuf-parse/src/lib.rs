@@ -24,7 +24,6 @@ mod protobuf_path;
 mod protobuf_rel_path;
 pub(crate) mod protoc;
 pub mod pure;
-mod rel_path;
 mod test_against_protobuf_protos;
 mod which_parser;
 
@@ -43,7 +42,7 @@ use crate::pure::model;
 
 #[derive(Clone)]
 pub(crate) struct FileDescriptorPair {
-    pub(crate) parsed: model::FileDescriptor,
-    pub(crate) descriptor_proto: protobuf::descriptor::FileDescriptorProto,
-    pub(crate) descriptor: FileDescriptor,
+  pub(crate) parsed:           model::FileDescriptor,
+  pub(crate) descriptor_proto: protobuf::descriptor::FileDescriptorProto,
+  pub(crate) descriptor:       FileDescriptor,
 }

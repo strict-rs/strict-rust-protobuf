@@ -1,0 +1,6 @@
+interface:
+  display_name: "Wave 1 Metadata Worker"
+  short_description: "Verify Wave 1 workspace metadata resolves and report readiness"
+  default_prompt: "Use $strict-proptest-wave1-metadata-worker for the assigned strict Proptest worker slice."
+policy:
+  allow_implicit_invocation: false

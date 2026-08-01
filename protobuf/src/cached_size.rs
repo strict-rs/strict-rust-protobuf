@@ -11,46 +11,46 @@ use std::sync::atomic::Ordering;
 /// This type should rarely be used directly.
 #[derive(Debug, Default)]
 pub struct CachedSize {
-    size: AtomicUsize,
+  size: AtomicUsize,
 }
 
 impl CachedSize {
-    /// Create a new `CachedSize` object.
-    pub const fn new() -> CachedSize {
-        CachedSize {
-            size: AtomicUsize::new(0),
-        }
+  /// Create a new `CachedSize` object.
+  pub const fn new() -> CachedSize {
+    CachedSize {
+      size: AtomicUsize::new(0)
     }
+  }
 
-    /// Get cached size
-    pub fn get(&self) -> u32 {
-        self.size.load(Ordering::Relaxed) as u32
-    }
+  /// Get cached size
+  pub fn get(&self) -> u32 {
+    self.size.load(Ordering::Relaxed) as u32
+  }
 
-    /// Set cached size
-    pub fn set(&self, size: u32) {
-        self.size.store(size as usize, Ordering::Relaxed)
-    }
+  /// Set cached size
+  pub fn set(&self, size: u32) {
+    self.size.store(size as usize, Ordering::Relaxed)
+  }
 }
 
 impl Clone for CachedSize {
-    fn clone(&self) -> CachedSize {
-        CachedSize {
-            size: AtomicUsize::new(self.size.load(Ordering::Relaxed)),
-        }
+  fn clone(&self) -> CachedSize {
+    CachedSize {
+      size: AtomicUsize::new(self.size.load(Ordering::Relaxed)),
     }
+  }
 }
 
 impl PartialEq<CachedSize> for CachedSize {
-    fn eq(&self, _other: &CachedSize) -> bool {
-        true
-    }
+  fn eq(&self, _other: &CachedSize) -> bool {
+    true
+  }
 }
 
 impl Eq for CachedSize {}
 
 impl Hash for CachedSize {
-    fn hash<H: Hasher>(&self, _state: &mut H) {
-        // ignore cached size in cache computation
-    }
+  fn hash<H: Hasher>(&self, _state: &mut H) {
+    // ignore cached size in cache computation
+  }
 }

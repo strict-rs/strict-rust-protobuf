@@ -1,0 +1,6 @@
+interface:
+  display_name: "Wave 6 Sync Worker"
+  short_description: "Rework strict-forbidden std lock arbitrary implementations"
+  default_prompt: "Use $strict-proptest-wave6-sync-worker for the assigned strict Proptest worker slice."
+policy:
+  allow_implicit_invocation: false

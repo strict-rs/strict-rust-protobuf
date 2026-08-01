@@ -1,0 +1,4 @@
+interface:
+  display_name: "Strict Proptest Completion"
+  short_description: "Audit final strict refactor completion"
+  default_prompt: "Use $strict-proptest-completion to audit the completed strict Proptest refactor before handoff."

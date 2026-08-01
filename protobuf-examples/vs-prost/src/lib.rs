@@ -23,10 +23,9 @@
 //! ### Use of derives
 //!
 //! Prost relies on `#[derive(::prost::Message)]` in generated code.
-//! * seems to be unnecessary, if code is generated, not written by hand,
-//!   derive does not help much.
-//! * derives also make code harder to understand: something like `cargo expand`
-//!   is needed, which is not as clear as looking at the generated code.
+//! * seems to be unnecessary, if code is generated, not written by hand, derive does not help much.
+//! * derives also make code harder to understand: something like `cargo expand` is needed, which is
+//!   not as clear as looking at the generated code.
 //!
 //! ## Unknown fields
 //!
@@ -118,28 +117,30 @@
 //! [grpc-rs](https://github.com/tikv/grpc-rs) is an implementation for both
 //! prost and rust-protobuf.
 
-mod rust_protobuf_protos {
-    include!(concat!(env!("OUT_DIR"), "/rust_protobuf_protos/mod.rs"));
+/// The rust-protobuf side of the exhibit: bindings generated from the comparison protos.
+pub mod rust_protobuf_protos {
+  include!(concat!(env!("OUT_DIR"), "/rust_protobuf_protos/mod.rs"));
 }
 
-mod prost_protos {
-    include!(concat!(env!("OUT_DIR"), "/_.rs"));
+/// The prost side of the exhibit: bindings generated from the same comparison protos.
+pub mod prost_protos {
+  include!(concat!(env!("OUT_DIR"), "/_.rs"));
 }
 
 #[cfg(test)]
 mod test {
-    use crate::prost_protos;
-    use crate::rust_protobuf_protos;
+  use crate::prost_protos;
+  use crate::rust_protobuf_protos;
 
-    #[test]
-    fn triangles() {
-        let mut rp = rust_protobuf_protos::triangle::Triangle::new();
-        let mut pr = prost_protos::Triangle::default();
+  #[test]
+  fn triangles() {
+    let mut rp = rust_protobuf_protos::triangle::Triangle::new();
+    let mut pr = prost_protos::Triangle::default();
 
-        rp.description = "The triangle".to_owned();
-        pr.description = "The triangle".to_owned();
+    rp.description = "The triangle".to_owned();
+    pr.description = "The triangle".to_owned();
 
-        rp.color = rust_protobuf_protos::triangle::Color::RED.into();
-        pr.color = prost_protos::Color::Red as i32;
-    }
+    rp.color = rust_protobuf_protos::triangle::Color::RED.into();
+    pr.color = prost_protos::Color::Red as i32;
+  }
 }

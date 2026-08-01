@@ -1,0 +1,4 @@
+interface:
+  display_name: "AGENTS.md Authoring"
+  short_description: "Author and maintain AGENTS.md files and the CLAUDE.md bridge"
+  default_prompt: "Use $strict-proptest-agents-md to create or update an AGENTS.md file correctly."

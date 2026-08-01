@@ -1,23 +1,22 @@
 [package]
 name = "rust-protobuf-perftest"
 version = "0.0.0"
-authors = ["Stepan Koltsov <stepan.koltsov@gmail.com>"]
-publish = false
-edition = "2021"
+authors.workspace = true
+publish.workspace = true
+edition.workspace = true
 
 [features]
 default = []
 proto3 = []
 with-bytes = ["protobuf/with-bytes"]
 
-[dependencies.protobuf]
-path = "../../../protobuf"
-
 [dependencies]
-rand = "~0.5"
+rand.workspace = true
+
+protobuf.workspace = true
 
 [build-dependencies]
-protobuf-codegen = { path = "../../../protobuf-codegen" }
+protobuf-codegen.workspace = true
 
 [[bin]]
 

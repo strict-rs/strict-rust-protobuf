@@ -6,6 +6,6 @@ use v3::V3Message;
 
 #[test]
 fn test() {
-    let _ = V2Message::new();
-    let _ = V3Message::new();
+  let _ = V2Message::new();
+  let _ = V3Message::new();
 }

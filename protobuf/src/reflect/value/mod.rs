@@ -28,61 +28,59 @@ pub(crate) mod value_ref;
 ///
 /// Used in reflection.
 pub trait ProtobufValue: Clone + Default + fmt::Debug + Send + Sync + Sized + 'static {
-    /// Actual implementation of type properties.
-    type RuntimeType: RuntimeTypeTrait<Value = Self>;
+  /// Actual implementation of type properties.
+  type RuntimeType: RuntimeTypeTrait<Value = Self>;
 }
 
 impl ProtobufValue for u32 {
-    type RuntimeType = RuntimeTypeU32;
+  type RuntimeType = RuntimeTypeU32;
 }
 
 impl ProtobufValue for u64 {
-    type RuntimeType = RuntimeTypeU64;
+  type RuntimeType = RuntimeTypeU64;
 }
 
 impl ProtobufValue for i32 {
-    type RuntimeType = RuntimeTypeI32;
+  type RuntimeType = RuntimeTypeI32;
 }
 
 impl ProtobufValue for i64 {
-    type RuntimeType = RuntimeTypeI64;
+  type RuntimeType = RuntimeTypeI64;
 }
 
 impl ProtobufValue for f32 {
-    type RuntimeType = RuntimeTypeF32;
+  type RuntimeType = RuntimeTypeF32;
 }
 
 impl ProtobufValue for f64 {
-    type RuntimeType = RuntimeTypeF64;
+  type RuntimeType = RuntimeTypeF64;
 }
 
 impl ProtobufValue for bool {
-    type RuntimeType = RuntimeTypeBool;
+  type RuntimeType = RuntimeTypeBool;
 }
 
 impl ProtobufValue for String {
-    type RuntimeType = RuntimeTypeString;
+  type RuntimeType = RuntimeTypeString;
 }
 
 impl ProtobufValue for Vec<u8> {
-    type RuntimeType = RuntimeTypeVecU8;
+  type RuntimeType = RuntimeTypeVecU8;
 }
 
 #[cfg(feature = "bytes")]
 impl ProtobufValue for Bytes {
-    type RuntimeType = RuntimeTypeTokioBytes;
+  type RuntimeType = RuntimeTypeTokioBytes;
 }
 
 #[cfg(feature = "bytes")]
 impl ProtobufValue for Chars {
-    type RuntimeType = RuntimeTypeTokioChars;
+  type RuntimeType = RuntimeTypeTokioChars;
 }
 
 // conflicting implementations, so generated code is used instead
-/*
-impl<E : ProtobufEnum> ProtobufValue for E {
-}
-
-impl<M : Message> ProtobufValue for M {
-}
-*/
+// impl<E : ProtobufEnum> ProtobufValue for E {
+// }
+//
+// impl<M : Message> ProtobufValue for M {
+// }

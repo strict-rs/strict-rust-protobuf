@@ -28,7 +28,6 @@ mod protobuf_type_box;
 mod repeated;
 mod runtime_type_box;
 mod service;
-mod type_dynamic;
 pub(crate) mod value;
 
 // Runtime type types are public, but not visible in public API.
@@ -42,26 +41,26 @@ pub mod rt;
 
 pub(crate) mod name;
 
-#[doc(hidden)]
-pub use self::enums::generated::GeneratedEnumDescriptorData;
 pub use self::enums::EnumDescriptor;
 pub use self::enums::EnumValueDescriptor;
-pub use self::field::runtime_field_type::RuntimeFieldType;
+#[doc(hidden)]
+pub use self::enums::generated::GeneratedEnumDescriptorData;
 pub use self::field::FieldDescriptor;
 pub use self::field::ReflectFieldRef;
+pub use self::field::runtime_field_type::RuntimeFieldType;
+pub use self::file::FileDescriptor;
 #[doc(hidden)]
 pub use self::file::generated::GeneratedFileDescriptor;
 pub use self::file::syntax::Syntax;
-pub use self::file::FileDescriptor;
 pub use self::map::ReflectMapMut;
 pub use self::map::ReflectMapRef;
+pub use self::message::MessageDescriptor;
 #[doc(hidden)]
 pub use self::message::generated::GeneratedMessageDescriptorData;
 pub use self::message::message_ref::MessageRef;
-pub use self::message::MessageDescriptor;
+pub use self::oneof::OneofDescriptor;
 #[doc(hidden)]
 pub use self::oneof::generated::GeneratedOneofDescriptorData;
-pub use self::oneof::OneofDescriptor;
 pub use self::optional::ReflectOptionalRef;
 pub use self::reflect_eq::ReflectEq;
 pub use self::reflect_eq::ReflectEqMode;
@@ -70,6 +69,6 @@ pub use self::repeated::ReflectRepeatedRef;
 pub use self::runtime_type_box::RuntimeType;
 pub use self::service::MethodDescriptor;
 pub use self::service::ServiceDescriptor;
+pub use self::value::ProtobufValue;
 pub use self::value::value_box::ReflectValueBox;
 pub use self::value::value_ref::ReflectValueRef;
-pub use self::value::ProtobufValue;

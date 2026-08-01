@@ -1,0 +1,4 @@
+interface:
+  display_name: "Strict Proptest Wave 5"
+  short_description: "Migrate internal test vocabulary"
+  default_prompt: "Use $strict-proptest-wave5 to complete strict proptest wave 5."

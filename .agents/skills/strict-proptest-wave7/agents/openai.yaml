@@ -1,0 +1,4 @@
+interface:
+  display_name: "Strict Proptest Wave 7"
+  short_description: "Close the strict lint policy and document the strict API"
+  default_prompt: "Use $strict-proptest-wave7 to complete strict proptest wave 7."

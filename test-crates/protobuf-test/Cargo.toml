@@ -1,9 +1,9 @@
 [package]
 name = "protobuf-test"
 version = "0.0.0"
-authors = ["Stepan Koltsov <stepan.koltsov@gmail.com>"]
-publish = false
-edition = "2021"
+authors.workspace = true
+publish.workspace = true
+edition.workspace = true
 description = """
 Common code of protobuf tests
 """
@@ -13,9 +13,9 @@ doctest = false
 bench = false
 
 [dependencies]
-regex = "1.5.5"
+regex.workspace = true
 
-protobuf = { path = "../../protobuf" }
-protobuf-parse = { path = "../../protobuf-parse" }
+protobuf.workspace = true
+protobuf-parse.workspace = true
 
-protobuf-test-common = { path = "../protobuf-test-common" }
+protobuf-test-common.workspace = true

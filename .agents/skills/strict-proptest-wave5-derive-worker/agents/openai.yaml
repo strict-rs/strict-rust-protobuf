@@ -1,0 +1,6 @@
+interface:
+  display_name: "Wave 5 Derive Test Worker"
+  short_description: "Migrate `proptest-derive` tests to strict helper vocabulary"
+  default_prompt: "Use $strict-proptest-wave5-derive-worker for the assigned strict Proptest worker slice."
+policy:
+  allow_implicit_invocation: false

@@ -1,21 +1,30 @@
 [package]
 name = "protobuf-fuzz-fuzz"
-version = "0.0.1"
-authors = ["Automatically generated"]
-publish = false
-edition = "2021"
+version.workspace = true
+authors.workspace = true
+publish.workspace = true
+edition.workspace = true
 
 [package.metadata]
 cargo-fuzz = true
 
-[dependencies.protobuf-fuzz]
-path = ".."
-[dependencies.libfuzzer-sys]
-git = "https://github.com/rust-fuzz/libfuzzer-sys.git"
+[dependencies]
+protobuf-fuzz.workspace = true
+libfuzzer-sys.workspace = true
 
 # Prevent this from interfering with workspaces
 [workspace]
 members = ["."]
+
+[workspace.package]
+version = "0.0.1"
+authors = ["Automatically generated"]
+publish = false
+edition = "2024"
+
+[workspace.dependencies]
+protobuf-fuzz = { path = "..", version = "0.0.0" }
+libfuzzer-sys = { git = "https://github.com/rust-fuzz/libfuzzer-sys.git", version = "0.1" }
 
 [[bin]]
 name = "all"

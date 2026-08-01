@@ -6,16 +6,16 @@ use super::test_singular_concat_pb::*;
 
 #[test]
 fn test_concat_bytes() {
-    let mut m = TestSingularConcat::new();
-    m.set_b(b"\xdd\xee".to_vec());
+  let mut m = TestSingularConcat::new();
+  m.set_b(b"\xdd\xee".to_vec());
 
-    test_deserialize("12 03 aa bb cc 12 02 dd ee", &m);
+  test_deserialize("12 03 aa bb cc 12 02 dd ee", &m);
 }
 
 #[test]
 fn test_concat_string() {
-    let mut m = TestSingularConcat::new();
-    m.set_s("\x61\x62".to_string());
+  let mut m = TestSingularConcat::new();
+  m.set_s("\x61\x62".to_string());
 
-    test_deserialize("0a 03 21 22 23 0a 02 61 62", &m);
+  test_deserialize("0a 03 21 22 23 0a 02 61 62", &m);
 }

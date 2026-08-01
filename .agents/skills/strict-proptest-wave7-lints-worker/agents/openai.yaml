@@ -1,0 +1,6 @@
+interface:
+  display_name: "Wave 7 Lints Worker"
+  short_description: "Opt prepared workspace members into strict lints and close lint residuals"
+  default_prompt: "Use $strict-proptest-wave7-lints-worker for the assigned strict Proptest worker slice."
+policy:
+  allow_implicit_invocation: false
