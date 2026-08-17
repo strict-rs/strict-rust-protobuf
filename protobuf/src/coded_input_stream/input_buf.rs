@@ -35,7 +35,7 @@ impl<'a> InputBuf<'a> {
   }
 
   pub(crate) unsafe fn from_bytes_ignore_lifetime(buf: &[u8]) -> InputBuf<'a> {
-    let buf = &*(buf as *const [u8]);
+    let buf = unsafe { &*(buf as *const [u8]) };
     Self::from_bytes(buf)
   }
 

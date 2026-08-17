@@ -20,9 +20,9 @@ pub struct FieldAccessor {
 impl GeneratedFieldAccessor {
   pub(crate) fn get_reflect<'a>(&self, m: &'a dyn MessageDyn) -> ReflectFieldRef<'a> {
     match self {
-      GeneratedFieldAccessor::V2(AccessorV2::Singular(ref a)) => ReflectFieldRef::Optional(a.accessor.get_field(m)),
-      GeneratedFieldAccessor::V2(AccessorV2::Repeated(ref a)) => ReflectFieldRef::Repeated(a.accessor.get_repeated(m)),
-      GeneratedFieldAccessor::V2(AccessorV2::Map(ref a)) => ReflectFieldRef::Map(a.accessor.get_reflect(m)),
+      GeneratedFieldAccessor::V2(AccessorV2::Singular(a)) => ReflectFieldRef::Optional(a.accessor.get_field(m)),
+      GeneratedFieldAccessor::V2(AccessorV2::Repeated(a)) => ReflectFieldRef::Repeated(a.accessor.get_repeated(m)),
+      GeneratedFieldAccessor::V2(AccessorV2::Map(a)) => ReflectFieldRef::Map(a.accessor.get_reflect(m)),
     }
   }
 }

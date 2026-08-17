@@ -162,7 +162,7 @@ fn check_test_version(file_path: &Path) {
   assert_eq!(expected_version_from_file_name, version, "for file: {:?}", file_path);
 }
 
-pub fn gen_in_dir_impl<F>(dir: &str, gen: F)
+pub fn gen_in_dir_impl<F>(dir: &str, generate: F)
 where
   F: for<'a> Fn(GenInDirArgs<'a>),
 {
@@ -183,7 +183,7 @@ where
 
   let customize = Customize::default().gen_mod_rs(false);
 
-  gen(GenInDirArgs {
+  generate(GenInDirArgs {
     out_dir: dir,
     input: &protos.iter().map(|a| a.as_ref()).collect::<Vec<&str>>(),
     customize,

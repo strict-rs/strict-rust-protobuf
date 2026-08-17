@@ -129,8 +129,8 @@ impl ReflectValueBox {
       ReflectValueBox::F32(v) => ReflectValueRef::F32(*v),
       ReflectValueBox::F64(v) => ReflectValueRef::F64(*v),
       ReflectValueBox::Bool(v) => ReflectValueRef::Bool(*v),
-      ReflectValueBox::String(ref v) => ReflectValueRef::String(v.as_str()),
-      ReflectValueBox::Bytes(ref v) => ReflectValueRef::Bytes(v.as_slice()),
+      ReflectValueBox::String(v) => ReflectValueRef::String(v.as_str()),
+      ReflectValueBox::Bytes(v) => ReflectValueRef::Bytes(v.as_slice()),
       ReflectValueBox::Enum(d, v) => ReflectValueRef::Enum(d.clone(), *v),
       ReflectValueBox::Message(v) => ReflectValueRef::Message(MessageRef::from(&**v)),
     }

@@ -72,10 +72,10 @@ protobuf-test-common  = { version = "0.0.0", path = "test-crates/protobuf-test-c
 # External dependencies of the protobuf crates, examples, and test crates.
 # Feature opt-ins (`derive`, `with-bytes`, `optional = true`) stay in the
 # member manifests so each crate keeps its own feature surface.
-anyhow     = "1.0.103"
+anyhow     = "1.0.104"
 bytes      = "1.12"
 env_logger = "0.11"
-fastrand   = "2.4.1"
+fastrand   = "2.5.0"
 glob       = "0.3"
 indexmap   = "2.14.0"
 log        = "0.4"
@@ -84,8 +84,8 @@ prost      = "0.14.4"
 prost-build = "0.14.4"
 protoc-bin-vendored = "=3.2.0"
 rand       = "~0.10"
-regex      = "1.13.0"
-serde      = "1.0.228"
+regex      = "1.13.1"
+serde      = "1.0.229"
 tempfile   = "3.27.0"
 which      = "8.0"
 
@@ -110,7 +110,7 @@ strict-test-support = { version = "0.1.0", git = "https://github.com/earthlings-
 # Source analysis — powers the `cq` cyclomatic-complexity gate in stask.
 # `span-locations` makes `proc_macro2::Span::start().line` meaningful outside a
 # proc-macro (stask parses files in a normal binary).
-syn         = { version = "2", features = ["full", "visit"] }
+syn         = { version = "3", features = ["full", "visit"] }
 proc-macro2 = { version = "1", features = ["span-locations"] }
 
 # Workspace introspection — stask uses `cargo metadata` (via this crate) to find

@@ -274,7 +274,7 @@ impl FieldDescriptor {
 
   fn singular(&self) -> SingularFieldAccessorRef<'_> {
     match self.get_impl() {
-      FieldDescriptorImplRef::Generated(GeneratedFieldAccessor::V2(AccessorV2::Singular(ref a))) => SingularFieldAccessorRef::Generated(a),
+      FieldDescriptorImplRef::Generated(GeneratedFieldAccessor::V2(AccessorV2::Singular(a))) => SingularFieldAccessorRef::Generated(a),
       FieldDescriptorImplRef::Generated(GeneratedFieldAccessor::V2(..)) => {
         panic!("not a singular field: {}", self)
       }
@@ -284,7 +284,7 @@ impl FieldDescriptor {
 
   fn repeated(&self) -> RepeatedFieldAccessorRef<'_> {
     match self.get_impl() {
-      FieldDescriptorImplRef::Generated(GeneratedFieldAccessor::V2(AccessorV2::Repeated(ref a))) => RepeatedFieldAccessorRef::Generated(a),
+      FieldDescriptorImplRef::Generated(GeneratedFieldAccessor::V2(AccessorV2::Repeated(a))) => RepeatedFieldAccessorRef::Generated(a),
       FieldDescriptorImplRef::Generated(GeneratedFieldAccessor::V2(..)) => {
         panic!("not a repeated field: {}", self)
       }
@@ -294,7 +294,7 @@ impl FieldDescriptor {
 
   fn map(&self) -> MapFieldAccessorRef<'_> {
     match self.get_impl() {
-      FieldDescriptorImplRef::Generated(GeneratedFieldAccessor::V2(AccessorV2::Map(ref a))) => MapFieldAccessorRef::Generated(a),
+      FieldDescriptorImplRef::Generated(GeneratedFieldAccessor::V2(AccessorV2::Map(a))) => MapFieldAccessorRef::Generated(a),
       FieldDescriptorImplRef::Generated(GeneratedFieldAccessor::V2(..)) => {
         panic!("not a map field: {}", self)
       }

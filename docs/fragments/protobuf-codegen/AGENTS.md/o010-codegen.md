@@ -3,7 +3,7 @@
 ## Layout
 
 - `codegen/` owns the `Codegen` builder, including the pure-parser vs `protoc` backend selection.
-- `gen/` is the emitter, one module per generated construct (`message`, `enums`, `oneof`, `extensions`, `map`, the `field/` family, file and `mod.rs` emission, `code_writer`, and the `rust/` identifier/path machinery); `gen/all.rs` is the shared assembly funnel.
+- `emitter/` is the emitter (named around the `gen` keyword reserved by edition 2024), one module per generated construct (`message`, `enums`, `oneof`, `extensions`, `map`, the `field/` family, file and `mod.rs` emission, `code_writer`, and the `rust/` identifier/path machinery); `emitter/all.rs` is the shared assembly funnel.
 - `customize/` owns the `Customize` options and the `CustomizeCallback` hooks that let build scripts inject attributes into generated code; `protobuf-examples/customize-serde` is the canonical callback example linked from this crate's docs — keep the two in sync when the callback API changes.
 - `compiler_plugin.rs` and `protoc_gen_rs.rs` implement the protoc plugin protocol behind the thin `protoc-gen-rs` bin shim.
 

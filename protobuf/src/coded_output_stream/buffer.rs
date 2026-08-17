@@ -93,7 +93,7 @@ impl OutputBuffer {
     debug_assert!(self.unfilled_len() >= 1);
     // SAFETY: caller is responsible for ensuring that byte fits in the buffer.
     let pos_within_buf = self.pos_within_buf;
-    self.buffer_mut().get_unchecked_mut(pos_within_buf).write(b);
+    unsafe { self.buffer_mut().get_unchecked_mut(pos_within_buf) }.write(b);
     self.pos_within_buf += 1;
   }
 
@@ -103,7 +103,7 @@ impl OutputBuffer {
     let bottom = self.pos_within_buf as usize;
     let top = bottom + (bytes.len() as usize);
     // SAFETY: caller is responsible for ensuring that `bytes` fits in the buffer.
-    let buffer = self.buffer_mut().get_unchecked_mut(bottom..top);
+    let buffer = unsafe { self.buffer_mut().get_unchecked_mut(bottom..top) };
     maybe_uninit_write_slice(buffer, bytes);
     self.pos_within_buf += bytes.len();
   }

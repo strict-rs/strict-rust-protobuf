@@ -25,7 +25,7 @@ pub(crate) unsafe fn maybe_ununit_array_assume_init<T, const N: usize>(array: [M
   // * `MaybeUninit<T>` and T are guaranteed to have the same layout
   // * `MaybeUninit` does not drop, so there are no double-frees
   // And thus the conversion is safe
-  (&array as *const _ as *const [T; N]).read()
+  unsafe { (&array as *const _ as *const [T; N]).read() }
 }
 
 // bool <-> BoolValue

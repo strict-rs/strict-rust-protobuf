@@ -134,7 +134,7 @@
 mod codegen;
 mod compiler_plugin;
 mod customize;
-mod gen;
+mod emitter;
 pub mod gen_and_write;
 pub mod protoc_gen_rs;
 
@@ -142,4 +142,4 @@ pub use codegen::Codegen;
 pub use customize::Customize;
 pub use customize::CustomizeCallback;
 #[doc(hidden)]
-pub use gen::paths::proto_name_to_rs;
+pub use emitter::paths::proto_name_to_rs;

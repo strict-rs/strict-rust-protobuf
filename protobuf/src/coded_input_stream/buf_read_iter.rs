@@ -226,7 +226,7 @@ impl<'a> BufReadIter<'a> {
   #[cfg(feature = "bytes")]
   unsafe fn uninit_slice_as_mut_slice(slice: &mut UninitSlice) -> &mut [MaybeUninit<u8>] {
     use std::slice;
-    slice::from_raw_parts_mut(slice.as_mut_ptr() as *mut MaybeUninit<u8>, slice.len())
+    unsafe { slice::from_raw_parts_mut(slice.as_mut_ptr() as *mut MaybeUninit<u8>, slice.len()) }
   }
 
   /// Returns 0 when EOF or limit reached.

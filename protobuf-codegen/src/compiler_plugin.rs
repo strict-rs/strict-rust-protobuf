@@ -18,12 +18,12 @@ pub struct GenResult {
   pub content: Vec<u8>,
 }
 
-pub fn plugin_main<F>(gen: F) -> anyhow::Result<()>
+pub fn plugin_main<F>(generate: F) -> anyhow::Result<()>
 where
   F: Fn(&GenRequest) -> anyhow::Result<Vec<GenResult>>,
 {
   let req = CodeGeneratorRequest::parse_from_reader(&mut stdin()).unwrap();
-  let result = gen(&GenRequest {
+  let result = generate(&GenRequest {
     file_descriptors:  &req.proto_file,
     files_to_generate: &req
       .file_to_generate

@@ -9,7 +9,7 @@ use protobuf_parse::ProtoPathBuf;
 
 use crate::Customize;
 use crate::customize::CustomizeCallback;
-use crate::gen::all::gen_all;
+use crate::emitter::all::gen_all;
 
 #[derive(Debug, thiserror::Error)]
 enum Error {

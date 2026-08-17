@@ -388,14 +388,14 @@ impl<'a> Resolver<'a> {
     if let Some(ref default) = input.t.options.as_slice().by_name("default") {
       let default = match output.type_() {
         protobuf::descriptor::field_descriptor_proto::Type::TYPE_STRING => {
-          if let &model::ProtobufConstant::String(ref s) = default {
+          if let &model::ProtobufConstant::String(s) = default {
             s.decode_utf8()?
           } else {
             return Err(ConvertError::DefaultValueIsNotStringLiteral.into());
           }
         }
         protobuf::descriptor::field_descriptor_proto::Type::TYPE_BYTES => {
-          if let &model::ProtobufConstant::String(ref s) = default {
+          if let &model::ProtobufConstant::String(s) = default {
             let mut buf = String::new();
             escape_bytes_to(&s.decode_bytes()?, &mut buf);
             buf

@@ -3,7 +3,7 @@
 use crate::Customize;
 use crate::compiler_plugin;
 use crate::customize::CustomizeCallbackDefault;
-use crate::gen::all::gen_all;
+use crate::emitter::all::gen_all;
 
 #[doc(hidden)]
 pub fn protoc_gen_rust_main() {

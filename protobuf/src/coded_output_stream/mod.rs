@@ -926,7 +926,7 @@ mod test {
   use crate::hex::decode_hex;
   use crate::hex::encode_hex;
 
-  fn test_write<F>(expected: &str, mut gen: F)
+  fn test_write<F>(expected: &str, mut write_fn: F)
   where
     F: FnMut(&mut CodedOutputStream) -> crate::Result<()>,
   {
@@ -937,7 +937,7 @@ mod test {
       let mut v = Vec::new();
       {
         let mut os = CodedOutputStream::new(&mut v as &mut dyn Write);
-        gen(&mut os).unwrap();
+        write_fn(&mut os).unwrap();
         os.flush().unwrap();
       }
       assert_eq!(encode_hex(&expected_bytes), encode_hex(&v));
@@ -949,7 +949,7 @@ mod test {
       r.resize(expected_bytes.len(), 0);
       {
         let mut os = CodedOutputStream::bytes(&mut r);
-        gen(&mut os).unwrap();
+        write_fn(&mut os).unwrap();
         os.check_eof();
       }
       assert_eq!(encode_hex(&expected_bytes), encode_hex(&r));
@@ -961,7 +961,7 @@ mod test {
       r.extend(&[11, 22, 33, 44, 55, 66, 77]);
       {
         let mut os = CodedOutputStream::vec(&mut r);
-        gen(&mut os).unwrap();
+        write_fn(&mut os).unwrap();
         os.flush().unwrap();
       }
 
