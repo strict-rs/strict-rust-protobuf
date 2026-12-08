@@ -16,4 +16,4 @@ The `protobuf` crate is the runtime library that generated code and end users de
 
 ## Tests
 
-- Unit tests live inline beside the code. Behavioral and conformance coverage lives in `test-crates/`, so runtime changes surface fallout there; rerun the codegen suites after touching the codec, reflection, or `rt/`.
+- Rerun the codegen suites after touching the codec, reflection or `rt/`.
